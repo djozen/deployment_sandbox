@@ -1,0 +1,100 @@
+@861544c;2026-12-03;Johan Nagou;feat: add GitLab service configuration to Docker Compose
+5	1	docker-compose-gilab.yml
+
+@a863c1e;2026-12-03;Johan Nagou;feat: add GitLab service configuration to Docker Compose
+23	0	docker-compose-gilab.yml
+
+@cb0218f;2026-12-03;Johan Nagou;fix: update volume paths in Docker Compose for GitLab service
+3	3	docker-compose-gilab.yml
+
+@d58f886;2026-11-23;Johan Nagou;feat: add .gitignore to exclude vendor directory
+1	0	.gitignore
+
+@bdcf362;2026-11-23;Johan Nagou;Remove Kubernetes deployment configuration, add new key file, and initialize package files for Docker Compose Light project
+0	0	docker-compose-light/.dockerignore => .dockerignore
+0	0	docker-compose-light/.env.dev => .env.dev
+0	0	docker-compose-light/.env.prod => .env.prod
+1	0	.gitignore
+0	0	docker-compose-light/.gitlab-ci.yml => .gitlab-ci.yml
+0	0	docker-compose-light/Caddyfile => Caddyfile
+0	0	docker-compose-light/Dockerfile => Dockerfile
+0	0	docker-compose-light/composer.json => composer.json
+0	0	docker-compose-light/composer.lock => composer.lock
+0	0	{docker-compose-light/deploy => deploy}/remote-deploy.sh
+0	64	docker-compose-gilab-runner.txt
+0	19	docker-compose-gilab.yml
+0	0	docker-compose-light/docker-compose.prod.yml => docker-compose.prod.yml
+0	0	docker-compose-light/docker-compose.yml => docker-compose.yml
+0	12	docker-compose/.dockerignore
+0	12	docker-compose/.env.dev
+-	-	"docker-compose/D\303\251ploiement d'une application PHP avec Docker Compose et GitLab CI CD.docx"
+0	134	docker-compose/docker-compose.dev.linux.yml
+0	158	docker-compose/docker-compose.dev.windows.yml
+0	134	docker-compose/docker-compose.prod.linux.yml
+0	12	docker-compose/docker/apache/Dockerfile
+0	19	docker-compose/docker/apache/Dockerfile.prod
+0	20	docker-compose/docker/apache/vhost.conf
+0	12	docker-compose/docker/certs/README.md
+0	6	docker-compose/docker/nginx/Dockerfile
+0	28	docker-compose/docker/nginx/default.conf
+0	47	docker-compose/docker/php/Dockerfile
+0	19	docker-compose/docker/php/php.ini
+0	14	docker-compose/docker/sync/Dockerfile
+0	13	docker-compose/docker/sync/excludes.txt
+0	33	docker-compose/docker/sync/sync.sh
+0	9	docker/gitlab-runner/DockerFile
+0	0	{docker-compose-light/docker => docker}/nginx/default.conf
+0	0	{docker-compose-light/docker => docker}/php/opcache.ini
+0	0	docker-compose-light/index.js => index.js
+-	-	k8s_test/Dockerfile multi-stage Symfony.docx
+0	83	k8s_test/deployment.yaml
+5	0	key
+0	0	docker-compose-light/package-lock.json => package-lock.json
+0	0	docker-compose-light/package.json => package.json
+0	0	{docker-compose-light/public => public}/index.html
+
+@859a606;2026-11-23;Johan Nagou;feat: initial commit of Docker Compose setup with multi-stage builds, CI/CD pipeline, and environment configuration
+12	0	docker-compose-light/.dockerignore
+7	0	docker-compose-light/.env.dev
+8	0	docker-compose-light/.env.prod
+81	0	docker-compose-light/.gitlab-ci.yml
+4	0	docker-compose-light/Caddyfile
+37	0	docker-compose-light/Dockerfile
+15	0	docker-compose-light/composer.json
+18	0	docker-compose-light/composer.lock
+18	0	docker-compose-light/deploy/remote-deploy.sh
+57	0	docker-compose-light/docker-compose.prod.yml
+30	0	docker-compose-light/docker-compose.yml
+21	0	docker-compose-light/docker/nginx/default.conf
+4	0	docker-compose-light/docker/php/opcache.ini
+0	0	docker-compose-light/index.js
+6	0	docker-compose-light/package-lock.json
+13	0	docker-compose-light/package.json
+8	0	docker-compose-light/public/index.html
+-	-	"docker-compose/D\303\251ploiement d'une application PHP avec Docker Compose et GitLab CI CD.docx"
+
+@74eb5a0;2026-11-18;Johan Nagou;Refactor code structure for improved readability and maintainability
+-	-	"docker-compose/D\303\251ploiement d'une application PHP avec Docker Compose et GitLab CI CD.docx"
+-	-	k8s_test/Dockerfile multi-stage Symfony.docx
+
+@5bb07d7;2026-11-18;Johan Nagou;Initial commit
+64	0	docker-compose-gilab-runner.txt
+19	0	docker-compose-gilab.yml
+12	0	docker-compose/.dockerignore
+12	0	docker-compose/.env.dev
+134	0	docker-compose/docker-compose.dev.linux.yml
+158	0	docker-compose/docker-compose.dev.windows.yml
+134	0	docker-compose/docker-compose.prod.linux.yml
+12	0	docker-compose/docker/apache/Dockerfile
+19	0	docker-compose/docker/apache/Dockerfile.prod
+20	0	docker-compose/docker/apache/vhost.conf
+12	0	docker-compose/docker/certs/README.md
+6	0	docker-compose/docker/nginx/Dockerfile
+28	0	docker-compose/docker/nginx/default.conf
+47	0	docker-compose/docker/php/Dockerfile
+19	0	docker-compose/docker/php/php.ini
+14	0	docker-compose/docker/sync/Dockerfile
+13	0	docker-compose/docker/sync/excludes.txt
+33	0	docker-compose/docker/sync/sync.sh
+9	0	docker/gitlab-runner/DockerFile
+83	0	k8s_test/deployment.yaml

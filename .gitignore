@@ -1,1 +1,5 @@
 /vendor/
+/node_modules/
+var/log/*
+var/cache/*
+var/sessions/*
