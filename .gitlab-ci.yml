@@ -15,7 +15,7 @@ test:
     - install-php-extensions intl pdo_mysql @composer
     - composer install --no-interaction --prefer-dist
   script:
-    - vendor/bin/phpunit
+    - bin/phpunit
 
 build:
   stage: build
