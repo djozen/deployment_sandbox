@@ -1,9 +1,3 @@
-x-logging: &default-logging
-  driver: json-file
-  options:
-    max-size: "10m"
-    max-file: "3"
-
 services:
   caddy:
     image: caddy:2-alpine
@@ -11,46 +5,45 @@ services:
     ports:
       - "80:80"
       - "443:443"
-    environment:
-      APP_DOMAIN: ${APP_DOMAIN}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data
       - caddy_config:/config
     depends_on:
-      - web
-    logging: *default-logging
+      web:
+        condition: service_healthy
 
   web:
     image: ${REGISTRY_IMAGE}/web:${IMAGE_TAG}
     restart: unless-stopped
     depends_on:
-      - php
-    logging: *default-logging
+      - app
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/nginx-health"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
 
-  php:
+  app:
     image: ${REGISTRY_IMAGE}/php:${IMAGE_TAG}
     restart: unless-stopped
     env_file: .env.prod
     depends_on:
       db:
         condition: service_healthy
-    logging: *default-logging
-
 
   db:
-    image: mysql:8.4
+    image: mariadb:11.4
     restart: unless-stopped
-    env_file: .env.prod
+    env_file: .env.db
     volumes:
       - db_data:/var/lib/mysql
     healthcheck:
-      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
       interval: 10s
       timeout: 5s
-      retries: 10  
-    logging: *default-logging
-      
+      retries: 10
+
 volumes:
   caddy_data:
   caddy_config:

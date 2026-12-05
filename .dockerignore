@@ -10,3 +10,6 @@ public/build
 .env.prod
 compose*.yaml
 backups
+compose.prod.yaml
+Caddyfile
+deploy
